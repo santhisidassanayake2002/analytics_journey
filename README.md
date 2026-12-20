@@ -13,4 +13,4 @@ As I am currently doing a part-time degree in Business Data Analytics alongside 
 ## Progress
 | Week | Deliverable | Status |
 |------|-------------|--------|
-| 1 | Skills-gap report | In progress |
+| 1 | Skills-gap report | Done |
